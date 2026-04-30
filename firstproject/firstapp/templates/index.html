@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservations</title>
+</head>
+<body>
+    <form method="POST">
+        <!-- CSRF Token is a security measure -->
+        {% csrf_token %}
+        <!-- Substitute the variable using double curly braces from the view.
+         as_p renders the field as a <p> tag -->
+        {{ form.as_p }}
+        <button type="submit">Make Reservation</button>
+    </form>
+</body>
+</html>
